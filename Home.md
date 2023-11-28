@@ -1,5 +1,5 @@
 # Overview
-_(TODO)_
+The project documentation provides a comprehensive guide to understanding and utilizing The Engine. Stay tuned as we continually update and expand this documentation to provide you with useful resources for developing rich and engaging projects.
 
 # Table of Contents
 - 1. [Engine logics](https://github.com/MCUmbrella/TheEngine/wiki/Engine-logics)
@@ -10,8 +10,8 @@ _(TODO)_
   - [Mouse, Keyboard](https://github.com/MCUmbrella/TheEngine/wiki/Lua-API:-1.-Inputs:-Mouse-and-Keyboard)
   - [Window](https://github.com/MCUmbrella/TheEngine/wiki/Lua-API:-2.-Window)
   - [RenderManager](https://github.com/MCUmbrella/TheEngine/wiki/Lua-API:-3.-RenderManager)
-  - [RenderLayer]() _(TODO)_
-  - [RenderEntity, TextRenderEntity]() _(TODO)_
+  - [RenderLayer](https://github.com/MCUmbrella/TheEngine/wiki/Lua-API:-4.-RenderLayer)
+  - [RenderEntity, TextRenderEntity](https://github.com/MCUmbrella/TheEngine/wiki/Lua-API:-5.-RenderEntity,-TextRenderEntity)
   - [SoundManager]() _(TODO)_
   - [Sound, PlayingSound]() _(TODO)_
   - [Music]() _(TODO)_
