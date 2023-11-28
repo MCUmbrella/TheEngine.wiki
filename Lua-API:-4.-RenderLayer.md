@@ -8,6 +8,12 @@ Get the order of the layer.
 
 Return: Integer value, which indicates the order.
 
+Example:
+```lua
+layer0 = RenderManager.getLayer(0)
+Runtime.log("The order of the default layer is: " .. layer0:getOrder())
+```
+
 ### addEntity
 Add an entity to the layer.
 
@@ -20,13 +26,15 @@ Throw:
 - **EngineException**: when
   - the texture has failed to load
 
+**NOTE:** Newly created entities are always located in the upper left corner (x=0, y=0).
+
 ### addText
 Add a text entity to the layer.
 
 Parameter:
-- **String content**: The text content.
+- **String content**: The text content to be shown.
 - **String fontName** _(optional)_: The name of the loaded font to use. Default is empty string.
-- **Number pt** _(optional)_: The font size to be used. Default is 32.
+- **Number pt** _(optional)_: Integer, which indicates the size of the font to be used. Default is 32.
 
 Return: The instance of the created text entity.
 
