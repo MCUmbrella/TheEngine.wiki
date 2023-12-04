@@ -12,6 +12,6 @@ The project documentation provides a comprehensive guide to understanding and ut
   - [RenderManager](https://github.com/MCUmbrella/TheEngine/wiki/Lua-API:-3.-RenderManager)
   - [RenderLayer](https://github.com/MCUmbrella/TheEngine/wiki/Lua-API:-4.-RenderLayer)
   - [RenderEntity, TextRenderEntity](https://github.com/MCUmbrella/TheEngine/wiki/Lua-API:-5.-RenderEntity,-TextRenderEntity)
-  - [SoundManager]() _(TODO)_
+  - [SoundManager](https://github.com/MCUmbrella/TheEngine/wiki/Lua-API:-6.-SoundManager)
   - [Sound, PlayingSound]() _(TODO)_
   - [Music]() _(TODO)_
